@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" role="img" aria-labelledby="title desc">
+  <title id="title">Logo de EcoLlamada</title>
+  <desc id="desc">Auricular telefónico dorado pálido con ondas de eco doradas y punto rojo de grabación sobre fondo gris casi negro.</desc>
+  <!-- Fondo exacto del icono adaptativo de la aplicación -->
+  <path fill="#121212" d="M0,0h108v108h-108z"/>
+  <path fill="#2A2417" d="M0,78 C28,62 48,96 76,80 C92,71 102,76 108,72 L108,108 L0,108 Z"/>
+  <!-- Auricular telefónico clásico -->
+  <path fill="#EAD9A8" d="M32,24 C32,21 34,19 37,19 L46,19 C49,19 51,21 51,24 L53,38 C53,41 52,43 49,44 L43,47 C47,55 53,61 61,65 L64,59 C65,56 67,55 70,55 L84,57 C87,57 89,59 89,62 L89,71 C89,74 87,76 84,76 C55,76 32,53 32,24 Z"/>
+  <!-- Ondas de eco -->
+  <path fill="none" stroke="#D4AF37" stroke-width="4" stroke-linecap="round" d="M66,24 C74,30 74,42 66,48"/>
+  <path fill="none" stroke="#FFD166" stroke-width="4" stroke-linecap="round" d="M76,17 C89,27 89,45 76,55"/>
+  <!-- Punto de grabación -->
+  <path fill="#EF6461" d="M28,82 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0"/>
+</svg>

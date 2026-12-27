@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="es.dashgaming.ecollamada"
+    android:versionCode="5"
+    android:versionName="1.1.2">
+
+    <uses-sdk
+        android:minSdkVersion="31"
+        android:targetSdkVersion="35" />
+
+    <uses-feature
+        android:name="android.hardware.telephony"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.microphone"
+        android:required="false" />
+
+    <!-- Permisos peligrosos: solo los imprescindibles para grabar y etiquetar la llamada. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.READ_CALL_LOG" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- Permisos normales (sin diálogo): servicio en primer plano manual,
+         altavoz opcional y evitar que la CPU se duerma durante la grabación. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+
+    <!-- Deliberadamente NO se piden: INTERNET, contactos, almacenamiento,
+         ubicación, SMS ni cámara. Las grabaciones viven en el espacio privado
+         de la app y solo salen si el usuario las comparte o exporta. -->
+
+    <application
+        android:name=".EcoLlamadaApp"
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme"
+        android:usesCleartextTraffic="false">
+
+        <activity
+            android:name=".MainActivity"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- El servicio de accesibilidad NO lee la pantalla
+             (canRetrieveWindowContent=false). Su única función es que Android
+             no silencie el micrófono de la app durante una llamada y detectar
+             el inicio/fin de la llamada junto al estado telefónico. -->
+        <service
+            android:name=".CallAccessibilityService"
+            android:exported="true"
+            android:foregroundServiceType="microphone"
+            android:label="@string/accessibility_service_label"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/accessibility_service_config" />
+        </service>
+
+        <service
+            android:name=".ManualRecordingService"
+            android:exported="false"
+            android:foregroundServiceType="microphone" />
+
+        <provider
+            android:name=".FileShareProvider"
+            android:authorities="es.dashgaming.ecollamada.files"
+            android:exported="false"
+            android:grantUriPermissions="true" />
+    </application>
+</manifest>

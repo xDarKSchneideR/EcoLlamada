@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema por defecto: gris muy oscuro, casi negro, con acentos dorados. -->
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#121212</item>
+        <item name="android:colorBackground">#121212</item>
+        <item name="android:colorAccent">#D4AF37</item>
+        <item name="android:textColorPrimary">#EAD9A8</item>
+        <item name="android:textColorSecondary">#C9A86A</item>
+        <item name="android:navigationBarColor">#121212</item>
+        <item name="android:statusBarColor">#121212</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+
+    <!-- Tema claro suave: arena cálida, nunca blanco puro. -->
+    <style name="AppThemeLight" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#EFE7D8</item>
+        <item name="android:colorBackground">#EFE7D8</item>
+        <item name="android:colorAccent">#8C6A12</item>
+        <item name="android:textColorPrimary">#3B2F16</item>
+        <item name="android:textColorSecondary">#75613A</item>
+        <item name="android:navigationBarColor">#EFE7D8</item>
+        <item name="android:statusBarColor">#EFE7D8</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EcoLlamada</string>
+    <string name="accessibility_service_label">EcoLlamada: grabación de llamadas</string>
+    <string name="accessibility_description">EcoLlamada usa este servicio solo para saber cuándo empieza y termina una llamada telefónica y para que Android no silencie el micrófono durante la llamada. No lee el contenido de la pantalla, no observa lo que escribes y no envía nada a internet: la app ni siquiera tiene permiso de internet. Las grabaciones se guardan únicamente en el espacio privado de EcoLlamada en tu móvil.</string>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Auricular telefónico clásico -->
+    <path
+        android:fillColor="#EAD9A8"
+        android:pathData="M32,24 C32,21 34,19 37,19 L46,19 C49,19 51,21 51,24 L53,38 C53,41 52,43 49,44 L43,47 C47,55 53,61 61,65 L64,59 C65,56 67,55 70,55 L84,57 C87,57 89,59 89,62 L89,71 C89,74 87,76 84,76 C55,76 32,53 32,24 Z" />
+    <!-- Ondas de eco -->
+    <path
+        android:strokeColor="#D4AF37"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M66,24 C74,30 74,42 66,48" />
+    <path
+        android:strokeColor="#FFD166"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M76,17 C89,27 89,45 76,55" />
+    <!-- Punto de grabación -->
+    <path
+        android:fillColor="#EF6461"
+        android:pathData="M28,82 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+</vector>

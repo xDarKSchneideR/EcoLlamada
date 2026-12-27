@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EcoLlamada — Graba tus llamadas solo en tu móvil</title>
+<link rel="icon" href="logo-ecollamada.svg" type="image/svg+xml">
+<meta name="description" content="EcoLlamada graba llamadas telefónicas en Android, guarda el audio solo en tu móvil, sin internet, sin cuentas y sin publicidad.">
+<style>
+:root{color-scheme:dark;--bg:#121212;--surface:#1e1e1e;--surface2:#2a2a2a;--text:#ead9a8;--muted:#c9a86a;--accent:#d4af37;--border:#4a3f28;--selected:#3a2e12}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6}
+main{max-width:920px;margin:auto;padding:28px 18px 56px}.hero{text-align:center;padding:34px 18px 10px}.icon{width:112px;height:112px;margin:auto;border-radius:28px;border:1px solid var(--border);display:block;object-fit:cover;box-shadow:0 12px 32px rgba(0,0,0,.35)}
+h1{font-size:clamp(38px,7vw,64px);margin:14px 0 4px}h2{color:var(--accent);margin-top:34px}h3{margin-bottom:6px}.tagline{font-size:20px;color:var(--muted);max-width:720px;margin:auto}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:20px;margin:18px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.grid .card{margin:0}
+.button{display:inline-block;background:var(--accent);color:#17130a;font-weight:800;text-decoration:none;padding:15px 24px;border-radius:14px;margin:8px 4px}.button.secondary{background:var(--surface2);color:var(--text);border:1px solid var(--border)}
+code{word-break:break-all;color:#ffd166}table{width:100%;border-collapse:collapse}th,td{border-bottom:1px solid var(--border);padding:10px;text-align:left}th{color:var(--accent)}
+.small{color:var(--muted);font-size:14px}a{color:#ffd166}.warn{border-color:#8a6d1f;background:var(--selected)}footer{text-align:center;color:var(--muted);margin-top:42px}
+</style></head><body><main>
+<section class="hero"><img class="icon" src="logo-ecollamada.svg" alt="Logo de EcoLlamada" width="112" height="112"><h1>EcoLlamada</h1>
+<p class="tagline">Tus llamadas, guardadas solo en tu móvil.<br>Sin internet, sin cuentas, sin publicidad y sin dependencias.</p>
+<p><a class="button" href="https://github.com/xDarKSchneideR/EcoLlamada/releases/latest/download/EcoLlamada-1.1.2.apk" download>Descargar EcoLlamada 1.1.2</a>
+<a class="button secondary" href="https://paypal.me/DarkSchneideR">Apoyar con PayPal</a></p>
+<p class="small">Android 12 o superior · APK de 69 KB · Gratuita · Todas las funciones disponibles sin pagar</p></section>
+
+<section class="card"><h2>Qué hace</h2><div class="grid">
+<div class="card"><h3>Grabación automática</h3><p>Al descolgar empieza a grabar y al colgar guarda el archivo con fecha, nombre, número y dirección de la llamada.</p></div>
+<div class="card"><h3>Organización completa</h3><p>Renombrar, notas, favoritas, búsqueda, filtros, ordenación, reproductor con saltos de 10 segundos y velocidad variable.</p></div>
+<div class="card"><h3>Exportar y compartir</h3><p>Exporta una grabación o todas en un ZIP con índice CSV. Solo sale del móvil lo que tú compartas manualmente.</p></div>
+<div class="card"><h3>Privacidad real</h3><p>No tiene permiso de internet, cuentas, publicidad ni analítica. Las grabaciones viven en el espacio privado de la app.</p></div>
+</div></section>
+
+<section class="card warn"><h2>La verdad sobre grabar llamadas en Android</h2>
+<p>Android reserva el audio interno de la llamada —ambas voces en digital— a las apps del sistema. Ninguna app instalable puede obtener ese permiso. EcoLlamada captura el micrófono sin que Android lo silencie durante la llamada y nivela el volumen.</p>
+<table><tr><th>Situación</th><th>Tu voz</th><th>Voz del interlocutor</th></tr>
+<tr><td>Altavoz / manos libres</td><td>Clara</td><td>Buena</td></tr>
+<tr><td>Auricular pegado a la oreja</td><td>Clara</td><td>Débil, mejorada por la nivelación</td></tr>
+<tr><td>Auriculares Bluetooth o de cable</td><td>Clara</td><td>Casi nula: no llega al micrófono</td></tr></table>
+<p>Si tu móvil ofrece grabación nativa del fabricante, úsala: es la única vía digital perfecta.</p></section>
+
+<section class="card"><h2>Instalación directa</h2><ol>
+<li>Descarga el APK y ábrelo. Android pedirá permitir instalar desde esa fuente.</li>
+<li>Abre EcoLlamada y concede micrófono, teléfono, registro de llamadas y notificaciones.</li>
+<li>Si la accesibilidad aparece bloqueada, ve a <strong>Ajustes → Aplicaciones → EcoLlamada → ⋮ → Permitir ajustes restringidos</strong>.</li>
+<li>Activa <strong>Ajustes → Accesibilidad → Aplicaciones instaladas → EcoLlamada</strong>. El servicio no lee la pantalla; evita que Android silencie el micrófono durante la llamada.</li>
+<li>En Samsung, añade EcoLlamada a <strong>Batería → Límites de uso en segundo plano → Aplicaciones que nunca se suspenden</strong>.</li>
+<li>Haz una llamada de prueba de unos 20 segundos hablando ambas personas.</li></ol>
+<p class="small">Play Protect puede mostrar avisos con apps instaladas fuera de Google Play que usan accesibilidad. Descarga EcoLlamada solo desde el canal oficial que indique su autor y comprueba la huella SHA-256.</p>
+<p><strong>SHA-256 de EcoLlamada 1.1.2:</strong><br><code>ad7136005c81cf8a0ec47b4ee0a4bd5531ec74d2b6c0a1a45a8bda3b52a9e5a2</code></p></section>
+
+<section class="card"><h2>Permisos mínimos</h2><ul>
+<li><strong>Micrófono:</strong> grabar el audio.</li><li><strong>Teléfono:</strong> detectar cuándo se descuelga y se cuelga.</li>
+<li><strong>Registro de llamadas:</strong> poner nombre, número y dirección al archivo.</li><li><strong>Notificaciones:</strong> avisar de la grabación y del guardado.</li>
+<li><strong>Accesibilidad sin leer pantalla:</strong> evitar que Android silencie el micrófono en llamada.</li></ul>
+<p>No pide internet, contactos, almacenamiento general, ubicación, SMS ni cámara.</p></section>
+
+<section class="card"><h2>Contacto y apoyo voluntario</h2>
+<p>¿Algo falla o tienes una sugerencia? Escribe a <a href="mailto:Dashgamingx@gmail.com">Dashgamingx@gmail.com</a>.</p>
+<p>EcoLlamada es gratuita y todas sus funciones están disponibles sin pagar. Si te resulta útil, puedes apoyar su mantenimiento con una donación voluntaria por PayPal. No desbloquea funciones ni ventajas.</p>
+<p><a class="button" href="https://paypal.me/DarkSchneideR">Donar con PayPal</a></p></section>
+
+<section class="card"><h2>Uso responsable</h2><p>Usa EcoLlamada solo en llamadas en las que participes y cumpliendo la ley de tu país, incluido pedir consentimiento cuando sea obligatorio. No la uses para grabar conversaciones ajenas ni difundir grabaciones vulnerando la intimidad de otras personas.</p>
+<p><a href="privacidad.html">Política de privacidad</a> · <a href="terminos.html">Términos de uso</a></p></section>
+<footer>EcoLlamada 1.1.2 · Java puro y APIs de Android · Cero dependencias</footer>
+</main></body></html>
